@@ -1,0 +1,123 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# test / lint / type-check caches
+.pytest_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.hypothesis/
+
+# ---------------------------------------------------------------------------
+# Notebooks
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+*.nbconvert.ipynb
+
+# ---------------------------------------------------------------------------
+# Editors and IDEs
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
+
+# ---------------------------------------------------------------------------
+# OS cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+.LSOverride
+Icon?
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Scratch / temporary output
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+tmp/
+temp/
+scratch/
+scratch_*/
+
+# ---------------------------------------------------------------------------
+# Pipeline output
+#
+# `results/` itself is deliberately NOT ignored: one complete run is committed
+# so the outputs can be read without running anything. Everything below is the
+# output of OTHER runs - different cutoffs, different alignments, experiments.
+# ---------------------------------------------------------------------------
+results_*/
+example_results/
+*_results/
+out/
+output/
+
+# Bayesian network runs: graphout.* is large, slow to produce and specific to
+# the machine that ran it. The job template (submitbn.py) IS committed.
+**/bnomics_job/graphout.*
+**/bnomics_job/*.pdf
+**/bnomics_job/run.log
+*.dot.pdf
+
+# ---------------------------------------------------------------------------
+# Data
+#
+# Alignments other than the two committed ones stay out of the repo by default:
+# input data usually belongs to whoever produced it, and dropping a collaborator's
+# file in here by accident should take a deliberate `git add -f`.
+# ---------------------------------------------------------------------------
+*.fasta
+*.fa
+*.faa
+*.aln
+*.sto
+*.csv
+!data/class_II_OR_fixed.fasta
+!examples/example_alignment.fasta
+# the committed example run's own outputs
+!results/**/*.csv
+!results/**/*.fasta

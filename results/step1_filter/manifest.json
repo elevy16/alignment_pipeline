@@ -1,0 +1,69 @@
+{
+  "tool": "alignment_pipeline",
+  "version": "1.0.0",
+  "step": "step1_filter",
+  "run_at": "2026-08-06T14:52:02+00:00",
+  "command": "run_pipeline.py --quiet",
+  "python": "3.9.6",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "inputs": [
+    {
+      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/data/class_II_OR_fixed.fasta",
+      "name": "class_II_OR_fixed.fasta",
+      "bytes": 166808,
+      "checksum": "sha256:302c008f5a29f4b2e18ca4f6188337afa95be3a34b3c7f2a00178c6f26a9e652"
+    }
+  ],
+  "parameters": {
+    "max_gap": 0.005,
+    "min_seq_occupancy": null,
+    "gap_chars": "-_.~"
+  },
+  "results": {
+    "n_seq": 334,
+    "n_col": 466,
+    "positions_kept": 280,
+    "positions_dropped": 186,
+    "max_gaps_allowed": 1,
+    "sequences_dropped": [],
+    "cell_pct_residue": 67.44,
+    "cell_pct_dash": 32.56,
+    "cell_pct_underscore": 0.0,
+    "seq_occupancy_min": 0.6438,
+    "seq_occupancy_median": 0.6706,
+    "seq_occupancy_max": 0.7661,
+    "otsu_threshold": 0.4707,
+    "kmeans_low_centre": 0.0096,
+    "kmeans_high_centre": 0.9721,
+    "kmeans_valley": 0.4908,
+    "cluster_separation": 0.9625,
+    "motifs_found": [
+      "DRY",
+      "MAYDRY",
+      "NPLHY",
+      "NPLIY"
+    ],
+    "conservation_mean_kept": 0.5431,
+    "conservation_mean_dropped": 0.5078,
+    "entropy_mean_kept": 2.0568,
+    "entropy_mean_dropped": 1.9118
+  },
+  "outputs": [
+    "class_II_OR_fixed_filtered_maxgap0p005.fasta",
+    "consensus.txt",
+    "conservation_summary.csv",
+    "conserved_positions.csv",
+    "cutoff_curve.csv",
+    "figures/alignment_map.png",
+    "figures/amino_acid_usage.png",
+    "figures/cell_composition.png",
+    "figures/conservation_entropy.png",
+    "figures/conservation_vs_occupancy.png",
+    "figures/gap_along_alignment.png",
+    "figures/gap_distribution.png",
+    "figures/positions_kept_curve.png",
+    "figures/sequence_occupancy.png",
+    "position_stats.csv",
+    "sequence_stats.csv"
+  ]
+}

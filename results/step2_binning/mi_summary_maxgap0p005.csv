@@ -1,0 +1,2 @@
+n_seq,n_positions,n_pairs,states_used,mean_MI,median_MI,max_MI,mi_threshold,n_strong,pct_strong,null_floor_mean,null_floor_p99,mean_MI_strong_full,mean_MI_strong_residue_only,n_strong_surviving_gap_removal
+334,280,39060,7,0.0421,0.0333,0.5512,0.2,196,0.502,0.0244,0.075,0.2498,0.247,183

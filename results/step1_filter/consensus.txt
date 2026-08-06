@@ -1,0 +1,17 @@
+# consensus (most common residue per column) for class_II_OR_fixed.fasta
+# 466 columns; '-' where no standard residue is present
+
+     1  ------MDSTFTGYMMYFSQCKPILALGKTMENEVKLNQTTVTSVTEFILLGLSDSPELQ
+    61  LLLFVLFLLIYLVTLLGT--NLLIILLIRLDSHLHTSPMYFFLSNLSFLDICYSSVTVPK
+   121  MLVNLLSSKQPEKKTISFAGCATQLFFFLFLGGTECFLLAVMAYDRYVAICNPLHYTVIC
+   181  FLLHYTVIMSPRLCVLLVAGSWVGGFLHSLIHTVLTFRLPFCGDAGGSNEINHFFCDIPP
+   241  LLKLACSDTSLNELVIFILSGLILLVPFLLILISYTFILSTILRIPSA------------
+   301  -----------SAEGRRKAFSTCSSHLTVVSLFYGTAIFMYLRPSSSHSLDKDK-----D
+   361  LDATDKVVSVFYTVVTPMLNPLIYSLRNKEVKGALKKLLGRKVSSSKKSLASLLRLFIET
+   421  LKAPLGRFCASCPLALIGIEACCNLPQRKFP---------------
+
+# motif sanity check (known landmarks found in the consensus)
+#   D[ER]Y (3x50 activation switch)            DRY  at columns 165-167
+#   NP..Y (7x50 NPxxY motif)                   NPLHY  at columns 172-176
+#   NP..Y (7x50 NPxxY motif)                   NPLIY  at columns 380-384
+#   MAYDRY (OR-family 3x50 context)            MAYDRY  at columns 162-167

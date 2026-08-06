@@ -1,0 +1,60 @@
+{
+  "tool": "alignment_pipeline",
+  "version": "1.0.0",
+  "step": "step2_binning",
+  "run_at": "2026-08-06T14:52:04+00:00",
+  "command": "run_pipeline.py --quiet",
+  "python": "3.9.6",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "inputs": [
+    {
+      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/data/class_II_OR_fixed.fasta",
+      "name": "class_II_OR_fixed.fasta",
+      "bytes": 166808,
+      "checksum": "sha256:302c008f5a29f4b2e18ca4f6188337afa95be3a34b3c7f2a00178c6f26a9e652"
+    },
+    {
+      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/results/step1_filter/position_stats.csv",
+      "name": "position_stats.csv",
+      "bytes": 30773,
+      "checksum": "sha256:c2cdd083486719ea00de865e796426e1d29f20b06037989ce50eed7943205a48"
+    }
+  ],
+  "parameters": {
+    "max_gap": 0.005,
+    "mi_threshold": 0.2,
+    "n_states": 7,
+    "class_map": "6 classes + gap"
+  },
+  "results": {
+    "n_seq": 334,
+    "n_positions": 280,
+    "n_pairs": 39060,
+    "states_used": 7,
+    "mean_MI": 0.0421,
+    "median_MI": 0.0333,
+    "max_MI": 0.5512,
+    "mi_threshold": 0.2,
+    "n_strong": 196,
+    "pct_strong": 0.502,
+    "null_floor_mean": 0.0244,
+    "null_floor_p99": 0.075,
+    "mean_MI_strong_full": 0.2498,
+    "mean_MI_strong_residue_only": 0.247,
+    "n_strong_surviving_gap_removal": 183
+  },
+  "outputs": [
+    "binned_maxgap0p005.csv",
+    "bnomics_input_maxgap0p005.csv",
+    "figures/arity_before_after.png",
+    "figures/class_composition.png",
+    "figures/example_pairs.png",
+    "figures/mi_distribution.png",
+    "figures/mi_full_vs_residue_only.png",
+    "figures/mi_heatmap.png",
+    "mi_maxgap0p005.csv",
+    "mi_strong_maxgap0p005.csv",
+    "mi_summary_maxgap0p005.csv",
+    "state_probs_maxgap0p005.csv"
+  ]
+}

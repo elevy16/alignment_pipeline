@@ -1,0 +1,4 @@
+set,n_positions,conservation_mean,conservation_median,entropy_mean,entropy_median,occupancy_mean
+kept,280,0.5431,0.4902,2.0568,2.2613,0.9997
+dropped,186,0.5078,0.4225,1.9118,2.0,0.1846
+all,466,0.5316,0.4731,2.0096,2.2047,0.6744
