@@ -8,7 +8,7 @@
   "platform": "macOS-26.3.1-arm64-arm-64bit",
   "inputs": [
     {
-      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/data/class_II_OR_fixed.fasta",
+      "path": "data/class_II_OR_fixed.fasta",
       "name": "class_II_OR_fixed.fasta",
       "bytes": 166808,
       "checksum": "sha256:302c008f5a29f4b2e18ca4f6188337afa95be3a34b3c7f2a00178c6f26a9e652"

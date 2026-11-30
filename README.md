@@ -15,6 +15,30 @@ That runs the whole thing on `data/class_II_OR_fixed.fasta` (334 olfactory
 receptor sequences, 466 alignment columns) at a **0.5% gap cutoff**, and takes a
 few seconds.
 
+## Just need the filtering?
+
+Step 1 is the gap filter, and it runs on its own:
+
+```bash
+python3 run_pipeline.py --fasta your_alignment.fasta --steps 1 --outdir your_results
+```
+
+The filtered alignment is written to
+`your_results/step1_filter/<your_file>_filtered_maxgap0p005.fasta`. In the same
+folder, `position_stats.csv` lists every original column and whether it was kept.
+Use `--max-gap` to change the cutoff (the default, 0.005, keeps columns that are
+gapped in at most 0.5% of sequences). Columns keep their original numbers; see
+"Positions keep their original numbers" below.
+
+Two things to know about new data:
+
+- With fewer than 200 sequences, the default 0.005 allows no gaps at all (0.5% of
+  199 sequences is less than one), so only completely filled columns are kept. If
+  that leaves too few columns, try `--max-gap 0.05`, and look at `cutoff_curve.csv`
+  to see how many columns each cutoff would keep.
+- Every sequence needs a unique name in its `>` header, or the run stops with an
+  error.
+
 ---
 
 ## What the pipeline does
@@ -148,15 +172,15 @@ The same command on real data is just a different `--fasta` and `--max-gap`.
 
 ---
 
-## ⚠️ Positions keep their original numbers
+## Positions keep their original numbers
 
 Columns are named `aln001 … alnNNN` from the **input** alignment, and those names
 never change. `aln208` means the 208th column of the original file at every stage.
 
 This matters because **FASTA has no header row**. If you filter an alignment, save
 it, and read the filtered file back in, its first surviving column becomes column
-1 — every position label silently shifts and every hub points at the wrong
-residue. Step 2 therefore re-reads the *original* FASTA and selects columns using
+1. Every position label shifts and every hub points at the wrong residue, with no
+error to tell you. Step 2 therefore re-reads the *original* FASTA and selects columns using
 Step 1's table, and never reads the filtered FASTA. The filtered FASTA is an
 output for you to look at, not an input to the next step.
 

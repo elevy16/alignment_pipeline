@@ -8,13 +8,13 @@
   "platform": "macOS-26.3.1-arm64-arm-64bit",
   "inputs": [
     {
-      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/results/step2_binning/mi_maxgap0p005.csv",
+      "path": "results/step2_binning/mi_maxgap0p005.csv",
       "name": "mi_maxgap0p005.csv",
       "bytes": 618901,
       "checksum": "sha256:3a2d73636053f5a0340949e1a1ffc4207a8ee356a754aa11d9c3f73523c740a4"
     },
     {
-      "path": "/Users/estherlevy/Desktop/cityofhope_internship/alignment_pipeline/results/step2_binning/state_probs_maxgap0p005.csv",
+      "path": "results/step2_binning/state_probs_maxgap0p005.csv",
       "name": "state_probs_maxgap0p005.csv",
       "bytes": 17230,
       "checksum": "sha256:de23dbf1b2cf443edb18a763a24a82fca5192aa229b79b90ba293113e8739f4b"
